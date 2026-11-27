@@ -5,7 +5,7 @@
 ### I build software that reads the messy stuff (handwriting, scanned PDFs, 80k product listings) and turns it into something clean you can use.
 
 <a href="https://www.linkedin.com/in/umar-inayat-643510121/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://umarinayat-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FE428E?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://umar-inayat.pages.dev"><img src="https://img.shields.io/badge/Portfolio-FE428E?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:umarinayat111@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <br />
 <img src="https://komarev.com/ghpvc/?username=umarinayat&color=fe428e&style=flat-square&label=profile+views" alt="Profile views" />
