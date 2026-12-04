@@ -44,7 +44,7 @@ I lead development on a production **AI learning platform for Hong Kong schools 
 
 | | Project | What it does | Built with |
 |---|---|---|---|
-| 🎛️ | **[Sortie](https://github.com/umarinayat/sortie-deck)** *(open source)* | A command deck for Claude Code agents. Chat with each agent, chain them into flows with "ask me first" gates, run them on a schedule, or hand some to the Codex CLI or a local model. It runs on your own machine. | Node.js · vanilla JS · Claude Code plugin |
+| 🎛️ | **[Sortie](https://github.com/umarinayat/sortie-deck)** *(open source)* | A command deck for AI agents. Chat with each agent, chain them into flows with "ask me first" gates and run them on a schedule, on Claude Code, the Codex CLI, a local model or any OpenAI-style API. It runs on your own machine. | Node.js · vanilla JS · Claude Code plugin |
 | 🛒 | **PriceWatch PK** | Price comparison for Pakistani grocery stores. It matches about 81,000 listings from 10 stores into one catalog, with price history and deal alerts. | FastAPI · PostgreSQL · Next.js 15 PWA · Docker |
 | 💾 | **Game Save Finder** | Finds where more than 22,000 PC games keep their save files in about 0.3 s. It backs saves up to Google Drive and restores them, rolling back automatically if a restore fails. | Electron · React 19 · TypeScript |
 | 🧊 | **Tap Out 3D** *(in progress)* | A hyper-casual puzzle game: tap blocks to slide them out of a 3D shape. Every mesh, texture and sound is generated in code. | Unity 6 · C# · Android |
@@ -78,7 +78,7 @@ I lead development on a production **AI learning platform for Hong Kong schools 
 
 - 🧊 Shipping my first Unity mobile game (Android first)
 - 🛒 Getting PriceWatch PK ready for launch
-- 🤖 Building multi-agent AI workflows with [Sortie](https://github.com/umarinayat/sortie-deck), my open-source deck for Claude Code agents
+- 🤖 Building multi-agent AI workflows with [Sortie](https://github.com/umarinayat/sortie-deck), my open-source deck for AI agents
 - 💬 **Ask me about:** turning PDFs into structured data, grading with LLMs, real-time apps
 - 🤝 **Open to:** remote contract work on AI and full-stack products
 
